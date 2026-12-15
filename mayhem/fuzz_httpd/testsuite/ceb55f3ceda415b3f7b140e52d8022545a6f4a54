@@ -1,0 +1,6 @@
+GET /cgi-bin/x?a=1&b=2 HTTP/1.1
+Host: hization: BLength: 12
+Cont¤nt-Type: text/plain
+Authorisa;ion: Basic Y1==
+
+body

@@ -1,0 +1,9 @@
+project: savantenvs/embox
+target: fuzz_cpio
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cpio/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cpio
+    libfuzzer: true
+    timeout: 10
