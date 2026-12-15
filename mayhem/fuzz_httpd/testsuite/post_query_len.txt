@@ -1,0 +1,7 @@
+POST /cgi-bin/led?on=1&id=3 HTTP/1.1
+Host: 10.0.2.16
+Content-Length: 7
+X-Other: y
+Content-Type: application/x-www-form-urlencoded
+Authorization: Basic dXNlcjpwYXNz
+

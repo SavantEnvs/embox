@@ -1,0 +1,9 @@
+project: savantenvs/embox
+target: fuzz_bootp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bootp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bootp
+    libfuzzer: true
+    timeout: 10

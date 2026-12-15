@@ -1,0 +1,4 @@
+Minimal header shims so single embox parser sources compile against host libc for the
+sanitized libFuzzer harnesses (the full embox image is a relocatable kernel link with its
+own libc and cannot take ASan). Each shim either forwards to the real embox header in the
+tree or replaces a kernel-only facility (logging, printk, object pools) with a host one.

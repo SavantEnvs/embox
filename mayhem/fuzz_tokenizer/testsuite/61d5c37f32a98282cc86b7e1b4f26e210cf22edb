@@ -1,0 +1,1 @@
+moun -t vfat "/dev/sd a" '/mnt x' --opt=\"q\"

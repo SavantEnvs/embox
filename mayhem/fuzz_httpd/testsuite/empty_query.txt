@@ -1,0 +1,5 @@
+HEAD /? HTTP/1.1
+Accept: */*
+User-Agent: t
+Content-Length: 0
+
